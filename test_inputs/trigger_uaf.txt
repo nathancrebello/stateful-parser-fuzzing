@@ -1,0 +1,17 @@
+# Triggers BUG 3: Use-after-free
+# Re-enters [SECTION:name] after reaching STATE_DONE
+# section_buffer was freed in DONE transition, but accessed again
+
+[HEADER]
+version = 1.0
+protocol = custom
+
+[SECTION:network]
+port = 8080
+
+[DATA]
+payload = test
+checksum = abc
+
+[SECTION:attack]
+port = 9999

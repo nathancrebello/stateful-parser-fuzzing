@@ -1,0 +1,18 @@
+# Edge cases and boundary conditions
+# Empty values, special characters, max lengths
+
+[HEADER]
+version =
+protocol =
+
+[SECTION:edge]
+port = 0
+timeout = -1
+
+[SECTION:special]
+port = 65535
+timeout = 2147483647
+
+[DATA]
+payload = !@#$%^&*()_+-=[]{}|;:,.<>?
+checksum =

@@ -1,0 +1,15 @@
+# Invalid state transitions
+# Attempts to start with [SECTION] instead of [HEADER]
+# Should be rejected by parser
+
+[SECTION:invalid]
+port = 8080
+timeout = 30
+
+[HEADER]
+version = 1.0
+protocol = custom
+
+[DATA]
+payload = test
+checksum = abc

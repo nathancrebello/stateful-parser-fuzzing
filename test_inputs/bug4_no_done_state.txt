@@ -1,0 +1,13 @@
+# Attempt to trigger Bug 3 WITHOUT reaching DONE state first
+# This should NOT crash because we never reached DONE (where memory is freed)
+
+[HEADER]
+version = 1.0
+protocol = custom
+
+[SECTION:network]
+port = 8080
+
+# Try another section, but we never reached DONE so no use-after-free
+[SECTION:attack]
+port = 9999

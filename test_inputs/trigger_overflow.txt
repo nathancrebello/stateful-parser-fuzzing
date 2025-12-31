@@ -1,0 +1,15 @@
+# Triggers BUG 1: Buffer overflow in STATE_VALUES
+# Requires state sequence: INIT -> HEADER -> SECTION -> VALUES
+# The overflow_target key with a long value will overflow the 16-byte buffer
+
+[HEADER]
+version = 1.0
+protocol = custom
+
+[SECTION:attack]
+overflow_target = AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+port = 8080
+
+[DATA]
+payload = test
+checksum = xyz

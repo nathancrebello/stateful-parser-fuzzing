@@ -1,0 +1,7 @@
+# Attempt to trigger Bug 1 in wrong state (HEADER instead of VALUES)
+# This should NOT crash because we're in STATE_HEADER, not STATE_VALUES
+
+[HEADER]
+overflow_target = AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+version = 1.0
+protocol = custom

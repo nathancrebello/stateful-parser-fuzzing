@@ -1,0 +1,20 @@
+# Build outputs
+*.o
+*.out
+parser
+harness
+parser_fuzzed
+
+# AFL++ outputs
+afl_output/
+findings/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

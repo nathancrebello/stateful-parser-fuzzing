@@ -1,0 +1,14 @@
+# Simple valid configuration
+# This follows the required state sequence: INIT -> HEADER -> SECTION -> VALUES -> DATA -> DONE
+
+[HEADER]
+version = 1.0
+protocol = custom
+
+[SECTION:network]
+port = 8080
+timeout = 30
+
+[DATA]
+payload = somedata123
+checksum = abc

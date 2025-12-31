@@ -1,0 +1,22 @@
+# Complex valid configuration
+# Exercises multiple sections and state transitions
+
+[HEADER]
+version = 2.1
+protocol = advanced
+
+[SECTION:network]
+port = 8080
+timeout = 30
+
+[SECTION:security]
+port = 443
+timeout = 60
+
+[SECTION:database]
+port = 5432
+timeout = 120
+
+[DATA]
+payload = complex_payload_data_with_lots_of_info
+checksum = xyz789

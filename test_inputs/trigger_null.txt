@@ -1,0 +1,11 @@
+# Triggers BUG 2: Null pointer dereference
+# Jumps directly to [DATA] without proper [SECTION] setup
+# section_buffer is never allocated, causing NULL dereference
+
+[HEADER]
+version = 1.0
+protocol = custom
+
+[DATA]
+payload = test
+checksum = abc

@@ -1,0 +1,17 @@
+# Malformed input - corrupted format
+# Missing brackets, incomplete sections, random data
+
+[HEADER
+version = 1.0
+
+SECTION:broken]
+port 8080
+timeout = = 30
+
+[DATA
+payload test data
+checksum
+
+random garbage data here
+][][][
+====

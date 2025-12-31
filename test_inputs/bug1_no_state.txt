@@ -1,0 +1,4 @@
+# Attempt to trigger Bug 1 WITHOUT proper state sequence
+# This should NOT crash because we're not in STATE_VALUES
+
+overflow_target = AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
